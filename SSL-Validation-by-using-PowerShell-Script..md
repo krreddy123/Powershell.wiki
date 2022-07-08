@@ -33,13 +33,13 @@
  $messagetitle = "[ATTENTION] $url SSL Certificate(s) that need your attention"
 }
 
-##Get the user credentails
+## ##Get the user credentials
 
-$username = "DuggireddyK@asidatamyte.com"
+$username = "DuggireddyK@domain.com"
 
 $password = "Start1Dart#" | ConvertTo-SecureString -AsPlainText -Force
 
-##Create hash for email
+## ##Create hash for email
 
 $email = @{
 

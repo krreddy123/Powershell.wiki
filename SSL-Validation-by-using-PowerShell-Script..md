@@ -36,18 +36,27 @@
 ##Get the user credentails
 
 $username = "DuggireddyK@asidatamyte.com"
+
 $password = "Start1Dart#" | ConvertTo-SecureString -AsPlainText -Force
 
 ##Create hash for email
 
 $email = @{
+
   from = $username
+
   to = $username
+
   subject = $messagetitle
+
   smtpserver = "smtp.office365.com"
+
   body = $message
+
   credential = New-Object System.Management.Automation.PSCredential -ArgumentList $username, $password
+
   Port = "587" 
+
   UseSsl = $true
 }
 

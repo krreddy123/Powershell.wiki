@@ -4,7 +4,7 @@
 
  $timeoutMilliseconds = 30000
 
- $url = "https://digitalclipboarddev.datamyte.com" # Enter the URL of the site you want to check the certificate on
+ $url = "https://www.google.com" # Enter the URL of the site you want to check the certificate on
 
  [Net.ServicePointManager]::ServerCertificateValidationCallback = {$true}
 
